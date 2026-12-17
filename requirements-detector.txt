@@ -1,0 +1,3 @@
+# Free local detector (Hugging Face). Big download: PyTorch plus the model (about 380 MB).
+transformers>=4.41
+torch
